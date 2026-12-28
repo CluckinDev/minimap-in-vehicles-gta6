@@ -35,11 +35,15 @@ Not supported for now. Part of this mod is a native Linux module, and it would n
 
 `./build.sh` compiles the small native module with any C compiler and puts the archives in `dist/`.
 
+## Make it yours
+
+Fork it, take it apart, fix what bothers you, or use it as the starting point for your own mod. You do not need to ask. The licence only asks that you keep the credits and share your version's source under the same terms.
+
 ## Credits
 
 - PengVIn (GPL-3.0): `pengvin_mod.h`, the mod interface
 
-Made with the help of Claude.
+Vibe-coded with Claude, tested in the game by hand.
 
 ## Licence
 
