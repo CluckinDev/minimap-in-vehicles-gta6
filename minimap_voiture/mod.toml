@@ -1,0 +1,7 @@
+name = "Minimap in Vehicles Only"
+version = "0.3.0"
+author = "Daimnik"
+description = "Hides the game's own minimap on foot and shows it in vehicles."
+library = "libminimap_voiture.so"
+enabled = true
+abi = "1.0"
